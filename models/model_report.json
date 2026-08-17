@@ -1,0 +1,116 @@
+{
+    "best_model_name": "Logistic Regression",
+    "feature_columns": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+    ],
+    "all_results": {
+        "Logistic Regression": {
+            "accuracy": 0.8033,
+            "precision": 0.8,
+            "recall": 0.8485,
+            "f1_score": 0.8235,
+            "confusion_matrix": [
+                [
+                    21,
+                    7
+                ],
+                [
+                    5,
+                    28
+                ]
+            ]
+        },
+        "K-Nearest Neighbors": {
+            "accuracy": 0.7869,
+            "precision": 0.7778,
+            "recall": 0.8485,
+            "f1_score": 0.8116,
+            "confusion_matrix": [
+                [
+                    20,
+                    8
+                ],
+                [
+                    5,
+                    28
+                ]
+            ]
+        },
+        "Decision Tree": {
+            "accuracy": 0.8033,
+            "precision": 0.8182,
+            "recall": 0.8182,
+            "f1_score": 0.8182,
+            "confusion_matrix": [
+                [
+                    22,
+                    6
+                ],
+                [
+                    6,
+                    27
+                ]
+            ]
+        },
+        "Random Forest": {
+            "accuracy": 0.7541,
+            "precision": 0.7647,
+            "recall": 0.7879,
+            "f1_score": 0.7761,
+            "confusion_matrix": [
+                [
+                    20,
+                    8
+                ],
+                [
+                    7,
+                    26
+                ]
+            ]
+        },
+        "Support Vector Machine": {
+            "accuracy": 0.7705,
+            "precision": 0.7714,
+            "recall": 0.8182,
+            "f1_score": 0.7941,
+            "confusion_matrix": [
+                [
+                    20,
+                    8
+                ],
+                [
+                    6,
+                    27
+                ]
+            ]
+        },
+        "Naive Bayes": {
+            "accuracy": 0.7869,
+            "precision": 0.8333,
+            "recall": 0.7576,
+            "f1_score": 0.7937,
+            "confusion_matrix": [
+                [
+                    23,
+                    5
+                ],
+                [
+                    8,
+                    25
+                ]
+            ]
+        }
+    }
+}
